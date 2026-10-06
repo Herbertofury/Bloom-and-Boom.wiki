@@ -1,10 +1,8 @@
-# 🌸 Creeperella: Bloom & Boom
-
-![Bloom & Boom project artwork](https://github.com/Herbertofury/Bloom-and-Boom/raw/main/docs/assets/bloom-and-boom-banner.svg)
+# 🌸 Bloom & Boom
 
 **A botanical Creeper expansion for Minecraft 1.20.1 · Forge 47.4.23**
 
-Floral identities, themed Bloom Bursts, and a growing Shroomboom/Froglight family. ReBloom progression is a development goal, not a finished gameplay feature.
+Floral identities, themed Bloom Bursts, and a growing Shroomboom/Froglight family. Existing companion, whistle and reformation systems are documented in the recovered source; the newer ReBloom progression expansion still needs implementation and native validation.
 
 [Repository](https://github.com/Herbertofury/Bloom-and-Boom) · [Status](Status) · [Roadmap](Roadmap) · [Build and Testing](Build-and-Testing)
 
@@ -18,7 +16,7 @@ Floral identities, themed Bloom Bursts, and a growing Shroomboom/Froglight famil
 
 ## Where the project stands
 
-This new repository is the public documentation hub for **Creeperella: Bloom & Boom**. The recovered development source has **not yet been imported here**, and there is **no published release JAR in this repository**.
+This new repository is the public documentation hub for **Bloom & Boom**. The recovered development source has **not yet been imported here**, and there is **no published release JAR in this repository**.
 
 Historical Creeperella 1.5.0 and 1.6.0-dev6 checkpoints establish the recovered lineage. The working **1.6.0-dev7-polish39** source is a candidate requiring a fresh build and native Minecraft validation. Earlier checkpoint acceptance does not automatically validate later changes.
 
@@ -32,4 +30,4 @@ Restore a reproducible build, validate the exact candidate, and run client/serve
 
 The repository contains the corresponding [status](https://github.com/Herbertofury/Bloom-and-Boom/blob/main/docs/STATUS.md), [roadmap](https://github.com/Herbertofury/Bloom-and-Boom/blob/main/docs/ROADMAP.md), and [build notes](https://github.com/Herbertofury/Bloom-and-Boom/blob/main/docs/BUILD-AND-TESTING.md). Update both surfaces when a verified milestone changes; mark work complete only with supporting evidence.
 
-*Status reviewed 6 October 2026. Banner is project artwork, not a gameplay screenshot.*
+*Status reviewed 6 October 2026. Artwork will use actual in-game screenshots labeled with the captured version.*
