@@ -48,6 +48,12 @@ Offline resource and fixture tests are useful regression checks, but cannot esta
 
 ## Current recovery status
 
-Java 17, Gradle 8.8, Forge-cache archives and native Linux support packages have been located in the existing Dev Kit collection. Materialization, cache verification and the fresh candidate build are being completed. Historical PASS receipts are not a fresh PASS for dev7.
+As of 2026-10-06, a dev7 candidate JAR has been independently downloaded and inspected: **437,288 bytes**, SHA-256 `061ff99e83e4ba40782b1c4e3353b03e551b73b58ab1b843b8cfd6d2289d147c`. ZIP integrity passed; the archive contains 336 entries. This verifies an artifact exists, not gameplay or release readiness.
+
+The inspected candidate still has the old display name and project URL in `META-INF/mods.toml`; keep it as development evidence, not the public release. A later branding-corrected candidate has been reported but has not yet been independently inspected here.
+
+Earlier build-work reports describe successful compilation/reobfuscation and a development server reaching `Done`, followed by a native client blocker: `UnsatisfiedLinkError: Failed to locate library: liblwjgl.so`. These reports are not an independently repeated build or a production-JAR server/client acceptance test. Verify Linux x86_64 LWJGL native classifiers before retrying the client.
+
+**Still required:** recover the exact source/toolchain into the current executor, reproduce the build, verify the corrected public metadata, run production-JAR server and client tests, record clean save/shutdown/reload, and capture genuine in-game screenshots. Historical PASS receipts do not establish a fresh dev7 PASS.
 
 [Corresponding repository build notes](https://github.com/Herbertofury/Bloom-and-Boom/blob/main/docs/BUILD-AND-TESTING.md)
