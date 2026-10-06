@@ -13,7 +13,7 @@ This repository began as a new documentation hub. The recovered Creeperella deve
 | Historical lineage | Creeperella 1.5.x and 1.6.0 development checkpoints; preserve accepted artifacts |
 | Latest recovered source candidate | 1.6.0-dev7-polish39; Minecraft 1.20.1, Forge 47.4.23, Java 17 |
 | Recent offline work | Source/resource review and a small fixture-tested resource-audit patch; still under review |
-| Current build and native gameplay | Not yet freshly verified; recovering the documented Minecraft Dev Kit runtime |
+| Current build and native gameplay | Candidate JAR inspected; production gameplay remains unverified. See Build and Testing for exact evidence. |
 | ReBloom visual experiments | Unbuilt particle helpers, not completed lifecycle gameplay |
 
 ## Existing features documented in the recovered source
@@ -37,7 +37,9 @@ The new ReBloom direction must build on these systems rather than describe all c
 3. Exercise gameplay, client/server separation and save compatibility in Minecraft.
 4. Capture **actual in-game screenshots**, labeled with the tested version. Illustrated banners and synthetic renders are not substitutes for gameplay evidence.
 
-The prior chat environment reported no system Gradle, absent wrapper files and a DNS failure fetching official Gradle tooling. That describes one environment attempt, not proof that the established Dev Kit workflow cannot run. Runtime recovery is in progress.
+Direct recovery update (6 October 2026): official Java 17.0.20.1 and Gradle 8.8 have been downloaded, checksummed and launched successfully in an isolated workspace. The fresh build currently stops resolving the ForgeGradle plugin, before Java compilation; dependency recovery is ongoing. Three existing source-level checks passed: Cat rest reset, Cat behavior contract, and the narrow registry-reference audit (446 references). These are static/pure-state checks, not native gameplay or save-migration proof.
+
+An earlier dev7 JAR was independently inspected (437,288 bytes; SHA-256 `061ff99e83e4ba40782b1c4e3353b03e551b73b58ab1b843b8cfd6d2289d147c`). It retains old display metadata and is not an accepted release. Earlier build/server-start reports and the Linux LWJGL client failure remain report-level evidence until reproduced.
 
 ## Acceptance rule
 
