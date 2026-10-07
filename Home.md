@@ -1,4 +1,4 @@
-> **Latest checkpoint — 7 October 2026:** reference2 has a successful production build, exact-JAR dedicated-server checks, and actual native views of Mariglow, Verdalia and Nacrella, including a repaired charged overlay. Curved petals and Pie-driven eyes are implemented. **Exact reference-art fidelity remains unaccepted.** The source/JAR/QA bundle was delivered privately to the owner; public publication awaits approval. See [current evidence](Status#latest-reference2-checkpoint--7-october-2026). Earlier receipts below are historical; source-tree import and stable release remain open.
+> **Latest checkpoint — 7 October 2026:** reference3 has a successful production build, exact-JAR dedicated-server checks, and actual native views of Mariglow, Verdalia and Nacrella, including a repaired charged overlay. Fuller curved crowns, twelve chains, Pie-driven jewel eyes and translucent lanterns are implemented. **Exact reference-art fidelity remains unaccepted.** The source/JAR/QA bundle was delivered privately to the owner; public publication awaits approval. See [current evidence](Status#latest-reference3-checkpoint--7-october-2026). Earlier receipts below are historical; source-tree import and stable release remain open.
 
 # 🌸 Bloom & Boom
 
@@ -20,9 +20,9 @@ Floral identities, themed Bloom Bursts, and a growing Shroomboom/Froglight famil
 
 This new repository is the public documentation hub for **Bloom & Boom**. The recovered development source has **not yet been imported here**, and there is **no published release JAR in this repository**.
 
-Historical Creeperella 1.5.0 and 1.6.0-dev6 checkpoints establish the lineage. The current **1.6.0-dev7-polish39-reference2** development build passed Java 17/Gradle 8.8 build/reobfuscation and exact-JAR dedicated-server checks. All three Froglight variants were inspected inside the native development client; a charged-overlay defect was repaired and retested. The source/JAR/QA bundle was delivered privately; its public publication is pending approval.
+Historical Creeperella 1.5.0 and 1.6.0-dev6 checkpoints establish the lineage. The current **1.6.0-dev7-polish39-reference3** development build passed Java 17/Gradle 8.8 build/reobfuscation and exact-JAR dedicated-server checks. All three Froglight variants were inspected inside the native development client; a charged-overlay defect was repaired and retested. The source/JAR/QA bundle was delivered privately; its public publication is pending approval.
 
-![Actual reference2 Minecraft captures](https://github.com/Herbertofury/Bloom-and-Boom/raw/refs/heads/main/docs/native-froglights-reference2.png)
+![Actual reference3 Minecraft captures](https://github.com/Herbertofury/Bloom-and-Boom/raw/refs/heads/main/docs/native-froglights-reference3.png)
 
 *Actual cropped Minecraft captures, not concept art. Reference-art fidelity is still under review.*
 
