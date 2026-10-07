@@ -1,3 +1,5 @@
+> **Latest checkpoint — 7 October 2026:** visual1 has a successful Forge build, exact-JAR dedicated-server checks, and native development-client captures for Cinderella, Mariglow, Verdalia and Nacrella. Cat assets/animation remain unchanged. See [current status](https://github.com/Herbertofury/Bloom-and-Boom/wiki/Status#latest-visual-and-interaction-checkpoint---7-october-2026) for hashes, passed tests, and remaining gates. Older pending-client statements below describe the earlier recovery checkpoint. Source import and a stable release are still open.
+
 # Build and Testing
 
 [Home](Home) · [Status](Status) · [Roadmap](Roadmap)
