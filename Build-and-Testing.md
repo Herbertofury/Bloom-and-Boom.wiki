@@ -1,4 +1,4 @@
-> **Latest checkpoint — 7 October 2026:** visual1 has a successful Forge build, exact-JAR dedicated-server checks, and native development-client captures for Cinderella, Mariglow, Verdalia and Nacrella. Cat assets/animation remain unchanged. See [current status](https://github.com/Herbertofury/Bloom-and-Boom/wiki/Status#latest-visual-and-interaction-checkpoint---7-october-2026) for hashes, passed tests, and remaining gates. Older pending-client statements below describe the earlier recovery checkpoint. Source import and a stable release are still open.
+> **Latest checkpoint — 7 October 2026:** reference2 has a successful production build, exact-JAR dedicated-server checks, and actual native views of Mariglow, Verdalia and Nacrella, including a repaired charged overlay. Curved petals and Pie-driven eyes are implemented. **Exact reference-art fidelity remains unaccepted.** The source/JAR/QA bundle was delivered privately to the owner; public publication awaits approval. See [current evidence](Status#latest-reference2-checkpoint--7-october-2026). Earlier receipts below are historical; source-tree import and stable release remain open.
 
 # Build and Testing
 
@@ -6,7 +6,7 @@
 
 ## Target and reproducibility
 
-The recovered Bloom & Boom dev7-polish39 source targets **Minecraft 1.20.1, Forge 47.4.23, Java 17 and ForgeGradle 6**. Earlier native QA used Gradle 8.8 and a prepared Minecraft Dev Kit cache. Preserve exact source and artifact hashes when reproducing that workflow.
+The recovered Bloom & Boom dev7-polish39-reference2 source targets **Minecraft 1.20.1, Forge 47.4.23, Java 17 and ForgeGradle 6**. Earlier native QA used Gradle 8.8 and a prepared Minecraft Dev Kit cache. Preserve exact source and artifact hashes when reproducing that workflow.
 
 This GitHub repository currently contains documentation, not the recovered buildable source tree. Do not expect cloning the documentation hub alone to build a mod.
 
@@ -48,7 +48,17 @@ Use **actual in-game captures** with the candidate version and scenario recorded
 
 Offline resource and fixture tests are useful regression checks, but cannot establish full registry remapping, world loading, NBT migration or gameplay parity. Report each check as passed, failed, blocked or not run.
 
-## Current recovery status
+## Current reference2 verification
+
+The **486,850-byte** reference2 JAR, SHA256 `37e7c9514d241b83d2f7c9b8439b107fb6d9e68e9e8097a125c0f680c5271565`, passed build/reobfuscation and exact-JAR dedicated-server startup, ten-family spawn, saved-companion loading, save and exit-zero checks. Actual development-client captures cover all three Froglights, night readability and the charged-overlay repair; the final client also saved and exited zero.
+
+The private development bundle contains source and focused test receipts. All 21 packaged Froglight material images match the tested source. Regression checks preserve Cat assets/animation and existing Pie animation channels. Visual fidelity, more angle/motion coverage, production-client validation, broader gameplay/save compatibility and authenticated multiplayer remain open. The official cloud asset cache remains incomplete; no sound-completeness or performance claim is made.
+
+For fixed-camera Froglight checks, the bundle includes an isolated-world datapack with day/night, per-variant camera and charged/normal presets. Follow its fixture coordinates; FOV44 produces the current close-ups. Source identity, build success, gameplay checks and literal visual acceptance are separate gates.
+
+## Historical recovery checkpoint
+
+The following describes the earlier baseline, before inputfix1, visual1 and reference2; its former pending-client statements are not the current state.
 
 As of **7 October 2026**, the exact recovered source/toolchain and cache have been restored, fresh Java compilation and the Gradle production build/reobfuscation passed, and the branding-corrected candidate is **437,280 bytes**, SHA-256 `a95733e903a4afabe94e097c56724b65cb581b2e6138f73fcad41fefe71346df`. The archive passed integrity inspection and contains 76 classes. Display name and project URL are corrected; legacy registry identity, dependency ranges, credits and license are unchanged.
 
