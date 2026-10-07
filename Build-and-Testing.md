@@ -48,12 +48,12 @@ Offline resource and fixture tests are useful regression checks, but cannot esta
 
 ## Current recovery status
 
-As of 2026-10-06, a dev7 candidate JAR has been independently downloaded and inspected: **437,288 bytes**, SHA-256 `061ff99e83e4ba40782b1c4e3353b03e551b73b58ab1b843b8cfd6d2289d147c`. ZIP integrity passed; the archive contains 336 entries. This verifies an artifact exists, not gameplay or release readiness.
+As of **7 October 2026**, the exact recovered source/toolchain and cache have been restored, fresh Java compilation and the Gradle production build/reobfuscation passed, and the branding-corrected candidate is **437,280 bytes**, SHA-256 `a95733e903a4afabe94e097c56724b65cb581b2e6138f73fcad41fefe71346df`. The archive passed integrity inspection and contains 76 classes. Display name and project URL are corrected; legacy registry identity, dependency ranges, credits and license are unchanged.
 
-The inspected candidate still has the old display name and project URL in `META-INF/mods.toml`; keep it as development evidence, not the public release. A later branding-corrected candidate has been reported but has not yet been independently inspected here.
+The exact packaged JAR booted in a separate Forge 47.4.23 / Minecraft 1.20.1 production dedicated server. All ten active family spawns, the legacy Blossom-to-Cherry alias and controlled Cherry Grove/Mushroom Fields ecology checks passed. The production server loaded the saved named charged Cat and its tested tame/sit/owner/bond state from the isolated development QA world. Both server runs saved and shut down cleanly. These focused checks do not certify all save migrations or real-player behavior.
 
-Earlier build-work reports describe successful compilation/reobfuscation and a development server reaching `Done`, followed by a native client blocker: `UnsatisfiedLinkError: Failed to locate library: liblwjgl.so`. These reports are not an independently repeated build or a production-JAR server/client acceptance test. Verify Linux x86_64 LWJGL native classifiers before retrying the client.
+The earlier Linux native-library blocker is being addressed with checksum-verified official LWJGL Linux artifacts and a native desktop launch. Client rendering and gameplay are still **not accepted**. Network-restricted authentication-key retrieval warnings occurred during server testing; authenticated multiplayer was not tested.
 
-**Still required:** recover the exact source/toolchain into the current executor, reproduce the build, verify the corrected public metadata, run production-JAR server and client tests, record clean save/shutdown/reload, and capture genuine in-game screenshots. Historical PASS receipts do not establish a fresh dev7 PASS.
+**Still required:** native client and production-client testing, genuine in-game screenshots, companion/whistle/transformation interactions, broader save compatibility, resolution of the existing Nacrella protection-hash discrepancy and missing historical Cat-pose fixture, recovered-source import and release publication. See [Status](Status) for the precise evidence boundary. Historical PASS receipts do not establish a fresh dev7 PASS.
 
 [Corresponding repository build notes](https://github.com/Herbertofury/Bloom-and-Boom/blob/main/docs/BUILD-AND-TESTING.md)
